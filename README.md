@@ -1,2 +1,2 @@
-# pong_game
-the very classic arcade pong game
+# Pong Game
+the very classic arcade pong game but in pure python.
