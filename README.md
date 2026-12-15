@@ -1,2 +1,2 @@
 # Pong Game
-the very classic arcade pong game but in pure python.
+The very classic arcade pong game but in pure python.
