@@ -20,6 +20,6 @@ This game supports multi player.
   - S
 
 # Have a project in mind? Lets Build.
-`email`: `manassekpormegbe@gmail.com`
+`email`: `manassekpormegbe@gmail.com`  
 Socials in my profiles page :)
 
